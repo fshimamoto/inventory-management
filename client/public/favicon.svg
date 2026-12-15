@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="8" fill="#2563eb"/>
+  <!-- Isometric cube, same motif as the sidebar logo -->
+  <path d="M16 6.5 25 11.25v9.5L16 25.5 7 20.75v-9.5L16 6.5Z" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M7 11.25 16 16l9-4.75M16 16v9.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
